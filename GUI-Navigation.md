@@ -1,0 +1,1 @@
+This page includes information about navigating the GUI
